@@ -1,0 +1,8 @@
+{
+  "name": "drax",
+  "owner": { "name": "amin12tt" },
+  "metadata": { "description": "DRAX CTF Solver plugin" },
+  "plugins": [
+    { "name": "drax-ctf-solver", "source": "./", "description": "Evidence-based CTF and forensics solver with offline tools" }
+  ]
+}

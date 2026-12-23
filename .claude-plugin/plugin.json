@@ -1,0 +1,8 @@
+{
+  "name": "drax-ctf-solver",
+  "version": "1.0.0",
+  "description": "General CTF and forensics solver that proves its answers: packets, logs, steganography, hashes, ciphers, access control, file integrity and suspicious-file triage. Offline Python tools for Windows, Linux and macOS.",
+  "author": { "name": "amin12tt" },
+  "license": "MIT",
+  "keywords": ["ctf", "forensics", "security", "education", "pcap", "steganography", "log-analysis"]
+}
